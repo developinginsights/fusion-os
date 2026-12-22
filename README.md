@@ -27,6 +27,14 @@ Current prototype — v0.6
 | Native internet | DHCP and local HTTP tested in QEMU; external DNS remains unresolved |
 | Physical hardware | Not validated; Mac launcher has not been run on macOS |
 
+**Browser prototype — multitasking with Writer and Sheets** (illustrative workspace content)
+
+![FusionOS 0.6 interactive desktop](screenshots/FusionOS-0.6-Preview.png)
+
+**Native Linux VM — experimental Wayland clients**
+
+![FusionOS 0.6 Wayland lab](screenshots/FusionOS-0.6-Wayland.png)
+
 The web prototype and Linux VM are separate builds. FusionOS is not a production-ready operating system, and no third-party model partnerships or application compatibility claims are made.
 
 Technical direction
